@@ -2,8 +2,6 @@
 
 ## 🎯 Core Philosophy
 
-**"Kill semantics. Keep behavior. Ship code."**
-
 This system calculates credit scores from transaction data WITHOUT storing or analyzing:
 - ❌ Transaction descriptions (e.g., "Starbucks", "Rent to John")
 - ❌ User IDs or personal identifiers
