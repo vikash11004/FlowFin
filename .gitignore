@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.pth
+
+# Data (if sensitive)
+# Uncomment if you don't want to commit data files
+# data/raw/
+# data/synthetic/
+
+# Logs
+*.log
+
+# Environment variables
+.env
