@@ -148,12 +148,15 @@ class FormulaScorer:
         # Combined discipline metric
         # CV of 0 + spread of 0 = 100, CV of 1.5 + spread of 1 = 0
         combined_metric = (expense_volatility + category_spread) / 2.5
-        score = max(0, min(100, 100 * (1 - combined_metric)))
+        outflow = debits['amount'].sum()
+        inflow = df.loc[df['type'].str.upper() == 'CREDIT', 'amount'].sum()
+        uncovered = max(0, 1 - inflow / outflow) if outflow > 0 else 0
+        score = max(0, min(100, 100 * (1 - combined_metric) - 25 * uncovered))
         
         return {
             'score': score,
             'raw_value': combined_metric,
-            'explanation': f'Spending consistency. Volatility: {expense_volatility:.2f}, Category spread: {category_spread:.2f}'
+            'explanation': f'Spending consistency. Volatility: {expense_volatility:.2f}, Category spread: {category_spread:.2f}, Outflow above observed inflow: {uncovered:.0%}'
         }
     
     def _balance_survival_strength(self, df: pd.DataFrame) -> Dict:

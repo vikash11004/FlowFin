@@ -78,8 +78,8 @@ def test_api(profile_type):
             
             print(f"\n✅ API Response Successful")
             print(f"\nCredit Score: {result['credit_score']}/900")
-            print(f"Risk Level: {result['risk_emoji']} {result['risk_level']}")
-            print(f"Privacy Safe: {result['privacy_safe']}")
+            print(f"Risk Level: {result['risk_level']}")
+            print(f"Method: {result['method']}")
             
             print(f"\nComponent Breakdown:")
             for comp_name, comp_data in result['components'].items():
@@ -137,8 +137,6 @@ def main():
         print(f"\n✅ Formula-based scoring is working correctly!")
         print(f"   • Scores are deterministic")
         print(f"   • Full explainability via formulas")
-        print(f"   • Privacy-safe (PII destroyed)")
-        print(f"   • Regulatory compliant")
     else:
         print(f"\n❌ Some tests failed")
     

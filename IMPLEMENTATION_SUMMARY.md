@@ -1,3 +1,5 @@
+> Historical prototype notes. See [the current MVP guide](README.md) for the active build and model evaluation.
+
 # Implementation Complete: Formula-Based Credit Scoring
 
 ## ✅ What Was Implemented

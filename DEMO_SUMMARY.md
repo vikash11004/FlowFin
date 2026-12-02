@@ -1,3 +1,5 @@
+> Historical prototype notes. See [the current MVP guide](README.md) for the active build and model evaluation.
+
 # 🎉 MVP Credit Scoring System - COMPLETE ✅
 
 ## 📊 System Status

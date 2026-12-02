@@ -1,3 +1,5 @@
+> Current scoring note: spending discipline also deducts up to 25 component points in proportion to the share of spending above observed inflows. See [README](README.md) for the current application workflow.
+
 # Formula-Based Credit Scoring System
 
 ## Overview

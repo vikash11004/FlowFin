@@ -1,3 +1,5 @@
+> Historical prototype notes. See [the current MVP guide](README.md) for the active build and model evaluation.
+
 # Credit Score Model - Performance Report
 
 ## Model Version: v3.0 (Penalty-Tuned)
